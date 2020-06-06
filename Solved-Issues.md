@@ -2,3 +2,5 @@
 - As delete message update event is not available: https://core.telegram.org/bots/api#getting-updates. To remove a particular file using the bot, it's required to edit the original message by adding a caption which says "delete". See: 
 · https://github.com/gilpanal/bunchofsongs_bot/blob/41cbe9411a31ef95d3d83897a1a495c84097d85f/bot.js#L63 
 · https://github.com/gilpanal/bunchofsongs_bot/blob/41cbe9411a31ef95d3d83897a1a495c84097d85f/bot.js#L82
+
+- For the demo environment hosted in Heroku it was required to create a "cronjob" in order to wake up the bot every 30 min to avoid going to idle mode. More info: https://medium.com/better-programming/keeping-my-heroku-app-alive-b19f3a8c3a82
