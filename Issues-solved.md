@@ -1,0 +1,1 @@
+- The `file_id` attribute is variable. It's persistent but sometimes you can get a different `file_id` for for a same file requested. That's the reason to store the track entry in the DB as the combination of `file_unique_id` plus `date`: https://github.com/gilpanal/bunchofsongs_bot/blob/41cbe9411a31ef95d3d83897a1a495c84097d85f/dbhandler/dbhandler.js#L101
