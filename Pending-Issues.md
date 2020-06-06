@@ -1,2 +1,2 @@
-- Delete message update event is not available: https://core.telegram.org/bots/api#getting-updates. 
+- Delete message update event is not available: https://core.telegram.org/bots/api#getting-updates. Asked at: https://github.com/yagop/node-telegram-bot-api/issues/501
 - There's no way to access file without exposing the bot token: https://stackoverflow.com/questions/60397752/telegram-bot-api-public-download-urls-for-files-contain-bot-token
