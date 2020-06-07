@@ -1,0 +1,1 @@
+Steps required to get information to run the DB handler
