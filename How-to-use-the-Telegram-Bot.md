@@ -1,6 +1,6 @@
 Based on the current features, the following describes the steps required to:
 
-### * Automatic upload of audio files
+## Automatic upload of audio files
 
 ![Record voice](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_audio.jpeg)
 
@@ -11,9 +11,11 @@ Based on the current features, the following describes the steps required to:
 ## Delete files by caption text
 
 **Example deleting audio**
+
 ![Delete audio track](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_audio.jpeg)
 
 **Example deleting document**
+
 ![Delete document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_document.jpeg)
 
 
