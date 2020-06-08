@@ -3,11 +3,11 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 
 ### Standar commands:
 
-$ cd bunchofsongs_bot
-$ heroku login
-$ mkdir heroku_dev (if this folder it's not created)
-$ cd heroku_dev
-$ heroku git:clone -a "herokureponame" (or `heroku create` for the first time)
+`$ cd bunchofsongs_bot`
+`$ heroku login`
+`$ mkdir heroku_dev (if this folder it's not created)`
+`$ cd heroku_dev`
+`$ heroku git:clone -a "herokureponame" (or `heroku create` for the first time)`
 
 Manual process (this will be executed via script in the future):
 - Copy and paste files for the new version to be deployed. From rot folder to `heroku_dev/herokureponame`
@@ -16,6 +16,6 @@ Manual process (this will be executed via script in the future):
 
 To finish:
 
-$ git add .
-$ git commit -am "make it better"
-$ git push heroku master
+`$ git add .`
+`$ git commit -am "make it better"`
+`$ git push heroku master`
