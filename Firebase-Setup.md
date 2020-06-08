@@ -15,6 +15,7 @@ The following information is about how to set up properly the Firebase Project a
 
 ![Firebase Account](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/firebase_setup_1.png)
 
+![Generate Key](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/firebase_setup_2.png)
 
 More info: https://firebase.google.com/docs/admin/setup#initialize-sdk
 
