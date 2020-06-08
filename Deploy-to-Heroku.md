@@ -21,6 +21,8 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 - Modify `.gitignore` if necessary to not exclude `.env` and `account.json`
 - Update version at `package.json` if the changes are relevant
 
+
+>     $ heroku local web
 >     $ git status
 >     $ git add .
 >     $ git commit -am "make it better"
