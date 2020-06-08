@@ -10,6 +10,8 @@ The following information is about how to set up properly the Firebase Project a
 
 >.   Click Generate New Private Key, then confirm by clicking Generate Key.
 
->.   Securely store the JSON file containing the key. https://firebase.google.com/docs/admin/setup#initialize-sdk
+>.   Securely store the JSON file containing the key. 
+
+More info: https://firebase.google.com/docs/admin/setup#initialize-sdk
 
 4. Use the key for [account_dev.json](https://github.com/gilpanal/bunchofsongs_bot/blob/master/account_dev.json)
