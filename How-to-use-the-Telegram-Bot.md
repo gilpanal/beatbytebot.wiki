@@ -4,7 +4,7 @@ Based on the current features, the following describes the steps required to:
 
 ![Record voice](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_audio.jpeg)
 
-## Automatic upload of single document for Lyrics or other purposes
+## Automatic upload of single document
 
 ![Drop new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_document.jpeg)
 
