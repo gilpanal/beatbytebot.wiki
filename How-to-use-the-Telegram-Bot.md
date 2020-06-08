@@ -4,27 +4,27 @@ Based on the current features, the following describes the steps required to:
 
 ![Record voice](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_audio.jpeg)
 
-### * Automatic upload of single document for Lyrics or other purposes
+## Automatic upload of single document for Lyrics or other purposes
 
 ![Drop new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_document.jpeg)
 
-### * Delete files by caption text
+## Delete files by caption text
 
-![Delete audio track](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_audio.jpeg)
 **Example deleting audio**
+![Delete audio track](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_audio.jpeg)
 
-
-![Delete document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_document.jpeg)
 **Example deleting document**
+![Delete document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/delete_document.jpeg)
 
-### * Create collections to group songs/channels
+
+## Create collections to group songs/channels
 
 ![Create collection](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/create_collection.jpeg)
 
-### * Chat photo used as cover image for the song/channel
+## Chat photo used as cover image for the song/channel
 
 ![New chat photo](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/chat_photo.jpeg)
 
-### * Detect chat title changed
+## Detect chat title changed
 
 ![Change chat title](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/change_title.jpeg)
