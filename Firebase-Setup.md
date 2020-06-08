@@ -12,6 +12,10 @@ The following information is about how to set up properly the Firebase Project a
 
 >.   Securely store the JSON file containing the key. 
 
+
+![Firebase Account](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/firebase_setup_1.png)
+
+
 More info: https://firebase.google.com/docs/admin/setup#initialize-sdk
 
 4. Use the key for [account_dev.json](https://github.com/gilpanal/bunchofsongs_bot/blob/master/account_dev.json)
