@@ -9,7 +9,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 >     $ cd heroku_dev
 >     $ heroku git:clone -a "herokureponame" (or `heroku create`)
 >
->     Create `Procfile` if it's not created with the following: `web: node bot.js`
+>     Create `Procfile` file if it's not created with the following: `web: node bot.js`
 
 #### Commands in a normal flow
 >     $ cd bunchofsongs_bot
@@ -21,8 +21,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 - Copy and paste files for the new version to be deployed. From root folder to `heroku_dev/herokureponame`
 - Check the value of environment variable MODE at `.env`
 - Modify `.gitignore` if necessary to not exclude `.env` and `account.json`
-- Update version at `package.json` if the changes are relevant
-
+- Update `package.json` if the changes are relevant like a new node module
 
 
 >     $ heroku local web
