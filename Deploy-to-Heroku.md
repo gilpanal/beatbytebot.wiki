@@ -8,6 +8,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 >     $ mkdir heroku_dev (if this folder it's not created)
 >     $ cd heroku_dev
 >     $ heroku git:clone -a "herokureponame" (or `heroku create`)
+>     Create `Procfile` if it's not created with the following: `web: node bot.js`
 
 #### Commands in a normal flow
 >     $ cd bunchofsongs_bot
@@ -20,6 +21,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 - Check the value of environment variable MODE at `.env`
 - Modify `.gitignore` if necessary to not exclude `.env` and `account.json`
 - Update version at `package.json` if the changes are relevant
+
 
 
 >     $ heroku local web
