@@ -1,4 +1,4 @@
-Info about the data structure
+Info about the data structure. For a complete example please check: https://github.com/gilpanal/bunchofsongs_api/blob/master/test/testDB.json
 
 ### DB main entries are channels/groups/songs
 Here is an example of a DB containing information from a group and a channel
