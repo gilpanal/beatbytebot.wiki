@@ -8,6 +8,10 @@ Based on the current features, the following describes the steps required to:
 
 ![Drop new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_document.jpeg)
 
+Result:
+
+![Result new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/song_detail.png)
+
 ## Delete files by caption text
 
 **Example deleting audio**
@@ -22,6 +26,9 @@ Based on the current features, the following describes the steps required to:
 ## Create collections to group songs/channels
 
 ![Create collection](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/create_collection.jpeg)
+
+Result:
+![New collection successfully](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/index.png)
 
 ## Chat photo used as cover image for the song/channel
 
