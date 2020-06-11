@@ -1,21 +1,17 @@
 * [Automatic upload of audio files](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-audio-files)
-* [Automatic upload of single document](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-single-document)
+* [Automatic upload of single document (**TODO**)](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-single-document)
 * [Delete files by caption text](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#delete-files-by-caption-text)
 * [Create collections to group songs/channels](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#create-collections-to-group-songschannels)
-* [Chat photo used as cover image for the song/channel](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#chat-photo-used-as-cover-image-for-the-songchannel)
+* [Chat photo used as cover image for the song/channel (**TODO**)](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#chat-photo-used-as-cover-image-for-the-songchannel)
 * [Detect chat title changed](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#detect-chat-title-changed)
 
 ## Automatic upload of audio files
 
 ![Record voice](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_audio.jpeg)
 
-## Automatic upload of single document
+## Automatic upload of single document (**TODO**)
 
 ![Drop new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_document.jpeg)
-
-### Result:
-
-![Result new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/song_detail.png)
 
 ## Delete files by caption text
 
@@ -36,7 +32,7 @@
 
 ![New collection successfully](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/index.png)
 
-## Chat photo used as cover image for the song/channel
+## Chat photo used as cover image for the song/channel (**TODO**)
 
 ![New chat photo](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/chat_photo.jpeg)
 
