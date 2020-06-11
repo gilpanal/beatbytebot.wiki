@@ -3,7 +3,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 
 #### Standard commands for the first time:
 
->     $ cd bunchofsongs_bot
+>     $ cd beatbytebot
 >     $ heroku login
 >     $ mkdir heroku_dev (if this folder it's not created)
 >     $ cd heroku_dev
@@ -12,7 +12,7 @@ More info: https://devcenter.heroku.com/articles/getting-started-with-nodejs?sin
 >     Create `Procfile` file if it's not created with the following: `web: node bot.js`
 
 #### Commands in a normal flow
->     $ cd bunchofsongs_bot
+>     $ cd beatbytebot
 >     $ cd heroku_dev
 >     $ heroku login
 >     $ git pull
