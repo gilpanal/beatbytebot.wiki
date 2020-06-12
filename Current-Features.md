@@ -1,8 +1,8 @@
 * [Automatic upload of audio files](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-audio-files)
-* [Automatic upload of single document (**TODO**)](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-single-document)
+* [Automatic upload of single document (**TODO**)](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#automatic-upload-of-single-document-todo)
 * [Delete files by caption text](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#delete-files-by-caption-text)
 * [Create collections to group songs/channels](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#create-collections-to-group-songschannels)
-* [Chat photo used as cover image for the song/channel (**TODO**)](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#chat-photo-used-as-cover-image-for-the-songchannel)
+* [Chat photo used as cover image for the song/channel (**TODO**)](https://github.com/gilpanal/beatbytebot/wiki/Current-Features#chat-photo-used-as-cover-image-for-the-songchannel-todo)
 * [Detect chat title changed](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#detect-chat-title-changed)
 
 ## Automatic upload of audio files
