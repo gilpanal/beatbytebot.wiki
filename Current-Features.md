@@ -6,14 +6,25 @@
 * [Detect chat title changed](https://github.com/gilpanal/bunchofsongs_bot/wiki/Current-Features#detect-chat-title-changed)
 
 ## Automatic upload of audio files
+Record something with your voice or attach any audio file
 
 ![Record voice](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_audio.jpeg)
 
+Result:
+
+![Result New Audio tracks](https://github.com/gilpanal/beatbytebot/blob/master/doc/result_tracks.png)
+
 ## Automatic upload of single document (**TODO**)
+Attach a document to the chat. This feature is still not completed yet.
 
 ![Drop new document](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/new_document.jpeg)
 
+Result:
+
+![Result of Doc Attached Web View](https://raw.githubusercontent.com/gilpanal/beatbytebot/master/doc/result_document.png)
+
 ## Delete files by caption text
+To delete a file (audio or document) edit the message and type `delete` in the caption
 
 **Example deleting audio**
 
@@ -25,6 +36,7 @@
 
 
 ## Create collections to group songs/channels
+You can create a collection to tag different channels or groups. Type in the chat `collection: <YOUR COLLECTION NAME>`
 
 ![Create collection](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/create_collection.jpeg)
 
@@ -33,9 +45,15 @@
 ![New collection successfully](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/index.png)
 
 ## Chat photo used as cover image for the song/channel (**TODO**)
+The chat photo can be used as a cover image. This feature is still not completed yet.
 
 ![New chat photo](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/chat_photo.jpeg)
 
+Result:
+
+![Result Chat Photo Web View](https://github.com/gilpanal/beatbytebot/blob/master/doc/result_photo.png)
+
 ## Detect chat title changed
+When you change or edit the name of the chat is detected and updated.
 
 ![Change chat title](https://raw.githubusercontent.com/gilpanal/bunchofsongs_bot/master/doc/change_title.jpeg)
