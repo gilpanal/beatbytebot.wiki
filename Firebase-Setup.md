@@ -19,4 +19,4 @@ The following information is about how to set up properly the Firebase Project a
 
 More info: https://firebase.google.com/docs/admin/setup#initialize-sdk
 
-4. Use the key for [account_dev.json](https://github.com/gilpanal/bunchofsongs_bot/blob/master/account_dev.json)
+4. Use the key for [config/account.json](https://github.com/gilpanal/beatbytebot/blob/master/config/account_template.json)
