@@ -22,3 +22,4 @@ The code structure is as follows:
 - Bot code based on Telegraf.js to process messages: [bot.js](https://github.com/gilpanal/beatbytebot/blob/master/bot.js), [bot_helper.js](https://github.com/gilpanal/beatbytebot/blob/master/bot_helpers.js)
 - DB handler to delegate Firebase library the database operations: [dbhandler](https://github.com/gilpanal/beatbytebot/tree/master/dbhandler)
 - WebDevServer to visually check some of the bot actions: [webdevserver](https://github.com/gilpanal/beatbytebot/tree/master/webdevserver)
+- Config folder to handle sensitive information like Bot token or DB url for different environments
